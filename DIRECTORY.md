@@ -15,6 +15,7 @@
           - 📄 [FolderController.java](backend/src/main/java/cloudpage/controller/FolderController.java)
         - 📁 **dto**
           - 📄 [FileDto.java](backend/src/main/java/cloudpage/dto/FileDto.java)
+          - 📄 [FileResource.java](backend/src/main/java/cloudpage/dto/FileResource.java)
           - 📄 [FolderDto.java](backend/src/main/java/cloudpage/dto/FolderDto.java)
         - 📁 **exceptions**
           - 📄 [FileDeletionException.java](backend/src/main/java/cloudpage/exceptions/FileDeletionException.java)
@@ -39,3 +40,5 @@
     - 📁 **java**
       - 📁 **cloudpage**
         - 📄 [ApplicationTests.java](backend/src/test/java/cloudpage/ApplicationTests.java)
+        - 📁 **service**
+          - 📄 [FileServiceTest.java](backend/src/test/java/cloudpage/service/FileServiceTest.java)
